@@ -1,0 +1,18 @@
+Predictive Modeling Summary
+============================
+Model type: Classification
+Target column: status
+Training rows: 21
+Test rows: 8
+Accuracy: 0.8750
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   escalated       0.00      0.00      0.00         1
+     replied       0.88      1.00      0.93         7
+
+    accuracy                           0.88         8
+   macro avg       0.44      0.50      0.47         8
+weighted avg       0.77      0.88      0.82         8
+ROC AUC: 1.0000
