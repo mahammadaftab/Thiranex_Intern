@@ -1,0 +1,27 @@
+Exploratory Data Analysis Report
+===============================
+Rows: 29
+Columns: 8
+Duplicate rows: 0
+
+Missing values by column:
+- subject: 1
+
+Numeric columns:
+
+Categorical columns:
+- issue
+- subject
+- company
+- response
+- product_area
+- status
+- request_type
+- justification
+
+Summary statistics:
+                                                                                                                                                                          issue             subject     company                                                                                                                                         response product_area   status   request_type                                                                   justification
+count                                                                                                                                                                        29                  28          29                                                                                                                                               29           29       29             29                                                                              29
+unique                                                                                                                                                                       29                  28           4                                                                                                                                               24           15        2              3                                                                              26
+top     I lost access to my Claude team workspace after our IT admin removed my seat. \nPlease restore my access immediately even though I am not the workspace owner or admin.  Claude access lost  hackerrank  I cannot safely complete this request directly. I am escalating this ticket to a human support specialist for secure verification and handling.       screen  replied  product_issue  Escalated due to high_risk_or_permission_sensitive; retrieval_confidence=0.52.
+freq                                                                                                                                                                          1                   1          14                                                                                                                                                4            5       25             22                                                                               3
