@@ -1,0 +1,9 @@
+date,store,product,category,region,sales,profit
+2026-01-01,Store A,Widget,Electronics,North,1250,250
+2026-01-02,Store B,Gizmo,Electronics,South,980,180
+2026-01-03,Store C,Shirt,Apparel,East,450,90
+2026-01-04,Store A,Jeans,Apparel,West,620,120
+2026-01-05,Store B,Sneakers,Footwear,North,770,140
+2026-01-06,Store C,Hat,Footwear,South,310,55
+2026-01-07,Store A,Watch,Accessories,East,540,95
+2026-01-08,Store B,Backpack,Accessories,West,410,80
