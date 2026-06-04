@@ -1,0 +1,15 @@
+Data Cleaning & Visualization Summary
+===============================
+Original rows: 29
+Rows after duplicate removal: 29
+Rows after outlier removal: 29
+
+Columns included:
+- issue
+- subject
+- company
+- response
+- product_area
+- status
+- request_type
+- justification
